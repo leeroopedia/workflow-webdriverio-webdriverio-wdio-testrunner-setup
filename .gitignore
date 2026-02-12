@@ -1,0 +1,10 @@
+node_modules/
+dist/
+logs/
+allure-results/
+allure-report/
+.DS_Store
+*.tgz
+*.log
+.env
+coverage/

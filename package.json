@@ -1,0 +1,33 @@
+{
+  "name": "workflow-webdriverio-wdio-testrunner-setup",
+  "version": "1.0.0",
+  "description": "WDIO Testrunner setup for structured E2E test suites using WebdriverIO with Mocha",
+  "type": "module",
+  "scripts": {
+    "test": "npx wdio run ./config/wdio.conf.ts",
+    "test:chrome": "npx wdio run ./config/wdio.conf.ts --capabilities.browserName=chrome",
+    "test:firefox": "npx wdio run ./config/wdio.conf.ts --capabilities.browserName=firefox",
+    "test:spec": "npx wdio run ./config/wdio.conf.ts --spec",
+    "test:suite": "npx wdio run ./config/wdio.conf.ts --suite",
+    "setup": "node scripts/setup.mjs",
+    "validate": "node scripts/validate-config.mjs"
+  },
+  "keywords": [
+    "webdriverio",
+    "wdio",
+    "e2e",
+    "testing",
+    "mocha",
+    "browser-automation",
+    "testrunner"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@wdio/cli": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  }
+}
